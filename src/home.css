@@ -1,0 +1,87 @@
+.container {
+    position: relative;          /* Corrected */
+    display: flex;
+    justify-content: center;
+    align-items: center;          /* vertically center content */
+    background-color: #CB04A5;
+    text-align: center;
+    height: 100vh;               /* full screen height */
+}
+/* .btnHouse{
+    display: block;
+    justify-items: center;
+    align-items: center;
+
+}
+.btn{
+    background-color: violet;
+    border-radius: 20px;
+    border-width: 10px;
+    padding: 10px;
+    border-color: white;
+    color: white;
+} */
+
+.btnHouse {
+    display: flex;               /* horizontal layout */
+    align-items: center;         /* vertical centering */
+    justify-content: center;     /* center the group horizontally */
+    gap: 10px;                   /* space between button and text */
+}
+
+.btnHouse .btn {
+    background-color: #ff32d9;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    font-size: 1.2rem;
+    border-radius: 24px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.btnHouse .btn::before{
+    content:"New Analysis";
+    font-size: 2rem;
+}
+
+.btnHouse .btn:hover {
+    background-color: #a0038a;
+}
+
+.btnHouse p {
+    margin: 0;                   /* remove default margin */
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #fff9f9;
+}
+
+.container img {
+    width: 500px;                /* set desired size */
+    height: auto;
+    opacity: 1;                  /* fully visible */
+}
+
+.container h2 {
+    position: absolute;          /* overlay text on top of image */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+@keyframes zoomOut {
+    from {
+        transform: scale(1.5);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.logo-zoom {
+    animation: zoomOut 1.25s ease-out forwards;
+}

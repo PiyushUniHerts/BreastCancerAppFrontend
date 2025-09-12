@@ -1,0 +1,146 @@
+.patient-info-container{
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content:center;
+    min-height: 100vh;
+    overflow: hidden;
+    background-color: #CB04A5;
+    z-index: 0;
+}
+.patient-info-container img{
+    height: 100vh;
+    transform: translate(-50%, -50%);
+    width: auto;
+    position: absolute;
+    z-index: 0;
+}
+.patient-form{
+    
+    position: relative;
+    z-index: 1;
+    background: rgba(255,255,255,0.85);
+    padding: 30px;
+    border-radius: 12px;
+    gap: 20px;
+    padding: 30px;
+    border-radius: 16px;
+    width: 600px;
+    flex-direction: column;
+
+}
+
+.form-row{
+    display: flex;
+    gap: 20px;
+}
+
+.form-group{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label{
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+input[type="text"],
+input[type="date"] {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.upload-box {
+  border: 2px dashed #888;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.upload-label {
+  font-size: 1rem;
+  color: #555;
+}
+
+.upload-input {
+  display: none;
+}
+
+/* Button */
+.analyze-btn {
+  padding: 15px;
+  background-color: #cb04a5;
+  color: white;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.analyze-btn:hover {
+  background-color: #a10383;
+}
+.app-footer{
+    margin-top: 40px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #fff;
+  opacity: 0.8;
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+}
+.Footer-Link{
+    text-decoration: none;
+    color: #fff;
+}
+.loading-screen img{
+    height: 100vh;
+    transform: translate(-50%, -50%);
+    width: auto;
+    align-items: center;
+    position: absolute;
+    z-index: 0;
+}
+.loading-screen{
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    font-size: 100px;
+    color: #fff;
+}
+
+.analyzing{
+  color: white;
+}
+/* Loading overlay */
+.loading-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 60vh; /* adjust as needed */
+  font-size: 1.5rem;
+  color: #333;
+}
+
+/* Simple spinner animation */
+.spinner {
+  border: 6px solid #f3f3f3; 
+  border-top: 6px solid #0073e6; 
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  margin-bottom: 15px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
