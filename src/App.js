@@ -4,6 +4,9 @@ import "./App.css"
 import Home from "./home.js";
 import Results from "./results";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import LoginButton from './components/login';
+import LogoutButton from './components/logout';
+import Credential from './credential.js'
 // import Footer from "./footer.js";
 
 import PatientInfo from "./PatientInfo.js";
@@ -59,9 +62,9 @@ return(
 <Router>
   <Routes>
     <Route path="/"element={<Home/>}/>
+    <Route path='/signInOut'element={<Credential/>}/>
     <Route path="/patient-info" element={<PatientInfo/>}/>
     <Route path="/results" element={<Results/>}/>
-    
   </Routes>
 </Router>)
 }
